@@ -1,5 +1,7 @@
 package ies.puerto.es.mision4;
 
+import java.util.UUID;
+
 // TODO: Documenta esta clase con JavaDoc.
 public class Cerradura {
     private final String identificador;
@@ -8,7 +10,10 @@ public class Cerradura {
 
     // TODO: Implementar y documentar.
     public Cerradura() {
-        throw new UnsupportedOperationException("TODO");
+        this.identificador = UUID.randomUUID().toString();
+        this.codigo = 0000 ;
+        this.abierta = false;
+
     }
 
     // TODO: Implementar y documentar.
